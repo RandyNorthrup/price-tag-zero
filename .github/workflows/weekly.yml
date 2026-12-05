@@ -2,7 +2,7 @@ name: Weekly health check
 
 # Every Monday: ask GitHub about every listed repo (archived, inactive, license changes)
 # and check every link. Opens an issue labelled "health-check" when something fails,
-# or comments on the open one.
+# or comments on the open one, and closes it again once a run passes.
 
 on:
   schedule:
@@ -46,13 +46,37 @@ jobs:
           output: lychee-report.md
           fail: false
 
+      # A site that is down for a few minutes, or slow to answer this runner, is not
+      # broken: a single timeout or dropped connection among 500+ links used to fail
+      # the whole run. Check again after a pause and report only what fails twice.
+      - name: Wait before re-checking links
+        if: steps.links.outputs.exit_code != '0'
+        run: sleep 600
+
+      - name: Re-check links
+        id: links_retry
+        if: steps.links.outputs.exit_code != '0'
+        uses: lycheeverse/lychee-action@v2.9.0
+        with:
+          lycheeVersion: v0.24.2
+          args: --config lychee.toml README.md REPLACES.md EXCLUDED.md CONTRIBUTING.md
+          output: lychee-report.md
+          fail: false
+
+      - name: Sum up the link check
+        id: result
+        env:
+          FIRST: ${{ steps.links.outputs.exit_code }}
+          RETRY: ${{ steps.links_retry.outputs.exit_code }}
+        run: echo "links_exit=${RETRY:-$FIRST}" >> "$GITHUB_OUTPUT"
+
       - name: Open or update the health-check issue
-        if: steps.live.outcome == 'failure' || steps.links.outputs.exit_code != '0'
+        if: steps.live.outcome == 'failure' || steps.result.outputs.links_exit != '0'
         env:
           GH_TOKEN: ${{ github.token }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           LIVE_FAILED: ${{ steps.live.outcome == 'failure' }}
-          LINKS_EXIT: ${{ steps.links.outputs.exit_code }}
+          LINKS_EXIT: ${{ steps.result.outputs.links_exit }}
         run: |
           {
             echo "The weekly health check found something that needs a look. [Workflow run]($RUN_URL)"
@@ -83,6 +107,17 @@ jobs:
             gh issue create --title "Weekly health check: problems found" --label health-check --body-file issue.md
           fi
 
+      - name: Close the health-check issue when everything passes
+        if: steps.live.outcome == 'success' && steps.result.outputs.links_exit == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          number=$(gh issue list --label health-check --state open --limit 1 --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue close "$number" --comment "The weekly health check passed: every listed repo and every link checks out. [Workflow run]($RUN_URL)"
+          fi
+
       - name: Fail the run when something needs attention
-        if: steps.live.outcome == 'failure' || steps.links.outputs.exit_code != '0'
+        if: steps.live.outcome == 'failure' || steps.result.outputs.links_exit != '0'
         run: exit 1
