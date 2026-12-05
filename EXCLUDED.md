@@ -6,9 +6,9 @@ Plenty of great apps didn't make the list. Each one below was checked against [t
 
 Projects change. If an app below has dropped its paid tier, moved to an OSI license or come back to life, [suggest it again](https://github.com/RandyNorthrup/price-tag-zero/issues/new?template=add-app.yml) with the new evidence.
 
-168 apps checked and not listed, as of 2026-11-21.
+167 apps checked and not listed, as of 2026-12-04.
 
-**Jump to:** [Sells something (104)](#sells-something) · [Ads in the app (2)](#ads-in-the-app) · [Not OSI open source (20)](#not-osi-open-source) · [Inactive or archived (28)](#inactive-or-archived) · [No downloadable release (5)](#no-downloadable-release) · [No real GUI (2)](#no-real-gui) · [Doesn't replace paid software (7)](#doesnt-replace-paid-software)
+**Jump to:** [Sells something (104)](#sells-something) · [Ads in the app (2)](#ads-in-the-app) · [Not OSI open source (20)](#not-osi-open-source) · [Inactive or archived (28)](#inactive-or-archived) · [No downloadable release (4)](#no-downloadable-release) · [No real GUI (2)](#no-real-gui) · [Doesn't replace paid software (7)](#doesnt-replace-paid-software)
 
 ## Sells something
 
@@ -201,7 +201,6 @@ The rule: something you can download and run, such as a release, an installer, o
 | [API Dash](https://apidash.dev) | Developer Tools | Postman, Insomnia | Only desktop build is v0.3.0 (2023-11); environments, history and Postman import exist only in unreleased v0.5. |
 | [Graphite](https://graphite.art) | Photo & Graphics | Adobe Illustrator, Affinity Designer | No released desktop build yet (RC stage) and no self-host release; the project-hosted browser editor is the only stable form. Revisit when desktop ships. |
 | [HDDSuperClone](https://github.com/thesourcerer8/hddsuperclone) | Data Recovery | DeepSpar Disk Imager, R-Studio | GPL fork has no downloadable release (build from source); original site sells a PRO version. |
-| [SVG-PNG-Tool](https://github.com/RandyNorthrup/SVG-PNG-Tool) | Photo & Graphics | Paid icon and image converters | No downloadable release yet (runs from source with Python). Also: README says MIT but the LICENSE file is GPL-3.0. |
 | [WinFR Pro](https://github.com/kil0bit-kb/winfr-pro) | Data Recovery | Recuva Pro, EaseUS Data Recovery Wizard | Beta pre-release only, 74 stars, not widely used; wraps Microsoft's proprietary winfr CLI. |
 
 ## No real GUI

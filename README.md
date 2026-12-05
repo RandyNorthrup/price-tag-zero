@@ -8,9 +8,9 @@
 </h1>
 
 <p align="center">
-<a href="#contents"><img alt="286 apps" src="https://img.shields.io/badge/apps-286-FFC82E?style=for-the-badge&amp;labelColor=000000"></a>
+<a href="#contents"><img alt="287 apps" src="https://img.shields.io/badge/apps-287-FFC82E?style=for-the-badge&amp;labelColor=000000"></a>
 <a href="LICENSE"><img alt="License: CC0-1.0" src="https://img.shields.io/badge/license-CC0--1.0-FF3D89?style=for-the-badge&amp;labelColor=000000"></a>
-<img alt="Last updated 2026-11-21" src="https://img.shields.io/badge/last%20updated-2026--11--21-FFC82E?style=for-the-badge&amp;labelColor=000000">
+<img alt="Last updated 2026-12-04" src="https://img.shields.io/badge/last%20updated-2026--12--04-FFC82E?style=for-the-badge&amp;labelColor=000000">
 </p>
 
 <p align="center">
@@ -49,7 +49,7 @@
 - [![](assets/icons/28/system-utilities.png) System Utilities](#-system-utilities) (27)
 - [![](assets/icons/28/email.png) Email](#-email) (13)
 - [![](assets/icons/28/office-pdf.png) Office & PDF](#-office--pdf) (24)
-- [![](assets/icons/28/photo-graphics.png) Photo & Graphics](#-photo--graphics) (18)
+- [![](assets/icons/28/photo-graphics.png) Photo & Graphics](#-photo--graphics) (19)
 - [![](assets/icons/28/3d-cad.png) 3D & CAD](#-3d--cad) (12)
 - [![](assets/icons/28/audio.png) Audio](#-audio) (14)
 - [![](assets/icons/28/video-streaming.png) Video & Streaming](#-video--streaming) (22)
@@ -217,6 +217,7 @@
 - [Photoview](https://photoview.github.io) - Self-hosted photo gallery that turns folders into albums, with maps and sharing. Replaces: SmugMug, Google Photos (Google One storage). <img src="assets/badges/self-hosted.svg" alt="Self-hosted" title="A web app you host yourself" height="20"> <img src="assets/badges/license-agpl-3.0.svg" alt="License: AGPL-3.0" title="License: AGPL-3.0" height="20">
 - [Pinta](https://www.pinta-project.com) - Simple image editor with layers, adjustments, effects and drawing tools. Replaces: Acorn, Corel PaintShop Pro (basic edits). <img src="assets/badges/windows.svg" alt="Windows" title="Runs on Windows" height="20"> <img src="assets/badges/macos.svg" alt="macOS" title="Runs on macOS" height="20"> <img src="assets/badges/linux.svg" alt="Linux" title="Runs on Linux" height="20"> <img src="assets/badges/license-mit.svg" alt="License: MIT" title="License: MIT" height="20">
 - [Pixelorama](https://www.pixelorama.org) - Pixel art and sprite animation editor with layers, tilemaps and a timeline. Replaces: Aseprite, Pyxel Edit. <img src="assets/badges/windows.svg" alt="Windows" title="Runs on Windows" height="20"> <img src="assets/badges/macos.svg" alt="macOS" title="Runs on macOS" height="20"> <img src="assets/badges/linux.svg" alt="Linux" title="Runs on Linux" height="20"> <img src="assets/badges/portable.svg" alt="Portable" title="Runs without installing" height="20"> <img src="assets/badges/license-mit.svg" alt="License: MIT" title="License: MIT" height="20">
+- [Pixport](https://github.com/RandyNorthrup/pixport) - Exports one image as resized files, app icon sets, favicons and wallpapers for every OS. Replaces: Image2icon, Icon Slate. <img src="assets/badges/windows.svg" alt="Windows" title="Runs on Windows" height="20"> <img src="assets/badges/macos.svg" alt="macOS" title="Runs on macOS" height="20"> <img src="assets/badges/linux.svg" alt="Linux" title="Runs on Linux" height="20"> <img src="assets/badges/portable.svg" alt="Portable" title="Runs without installing" height="20"> <img src="assets/badges/license-mit.svg" alt="License: MIT" title="License: MIT" height="20"> <img src="assets/badges/maintainer.svg" alt="Maintainer&#x27;s project" title="Made by this list&#x27;s maintainer" height="20">
 - [RawTherapee](https://rawtherapee.com) - Raw photo processor with advanced demosaicing, color and detail tools. Replaces: Adobe Lightroom Classic, Capture One, DxO PhotoLab. <img src="assets/badges/windows.svg" alt="Windows" title="Runs on Windows" height="20"> <img src="assets/badges/macos.svg" alt="macOS" title="Runs on macOS" height="20"> <img src="assets/badges/linux.svg" alt="Linux" title="Runs on Linux" height="20"> <img src="assets/badges/portable.svg" alt="Portable" title="Runs without installing" height="20"> <img src="assets/badges/license-gpl-3.0.svg" alt="License: GPL-3.0" title="License: GPL-3.0" height="20">
 
 ## ![](assets/icons/28/3d-cad.png) 3D & CAD

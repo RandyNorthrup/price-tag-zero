@@ -1339,17 +1339,6 @@
   reason: Replaces free PDF readers, not paid software.
   checked: '2026-11-21'
 
-- id: svg-png-tool
-  name: SVG-PNG-Tool
-  url: https://github.com/RandyNorthrup/SVG-PNG-Tool
-  repo: https://github.com/RandyNorthrup/SVG-PNG-Tool
-  category: photo-graphics
-  replaces: [Paid icon and image converters]
-  group: no-release
-  reason: 'No downloadable release yet (runs from source with Python). Also: README says MIT but the LICENSE file is GPL-3.0.'
-  maintainer: true
-  checked: '2026-11-21'
-
 - id: tactical-rmm
   name: Tactical RMM
   url: https://docs.tacticalrmm.com

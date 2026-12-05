@@ -2229,6 +2229,27 @@
     money: 'https://www.pixelorama.org - ''free & open source sprite editor'', Patreon ''Support Us''; https://store.steampowered.com/app/2779170/Pixelorama/ - ''Buy Pixelorama $9.99'' Ruling: Allowed: same free app also sold on Steam.'
     gui: Screenshots on pixelorama.org; Godot-based desktop app (also web/Android)
 
+- id: pixport
+  name: Pixport
+  url: https://github.com/RandyNorthrup/pixport
+  repo: https://github.com/RandyNorthrup/pixport
+  category: photo-graphics
+  description: Exports one image as resized files, app icon sets, favicons and wallpapers for every OS.
+  replaces: [Image2icon, Icon Slate]
+  platforms: [windows, macos, linux]
+  portable: true
+  license: MIT
+  maintainer: true
+  last_release: '2026-11-22'
+  last_activity: '2026-12-04'
+  checked: '2026-12-04'
+  evidence:
+    license_url: https://github.com/RandyNorthrup/pixport/blob/main/LICENSE
+    release_url: https://github.com/RandyNorthrup/pixport/releases/tag/v2.1.1
+    release_note: 'v2.1.1: portable Windows x64 .exe, macOS arm64 and x64 .dmg, Linux x64 tarball, with SHA256SUMS.txt.'
+    money: 'README checked: free; GitHub Sponsors and PayPal donations only; no paid edition.'
+    gui: PySide6 desktop app (pixport-gui) with a live export preview; screenshots in the README. Also a CLI.
+
 - id: rawtherapee
   name: RawTherapee
   url: https://rawtherapee.com

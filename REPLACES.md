@@ -221,7 +221,9 @@ Every paid product named in [Price Tag Zero](README.md), A to Z, with the free, 
 | --- | --- |
 | iA Writer | [ghostwriter](https://ghostwriter.kde.org), [MarkText](https://github.com/marktext/marktext), [Zettlr](https://www.zettlr.com) |
 | iCloud Photos (iCloud+) | [Immich](https://immich.app), [LibrePhotos](https://docs.librephotos.com) |
+| Icon Slate | [Pixport](https://github.com/RandyNorthrup/pixport) |
 | IDA Pro | [Ghidra](https://ghidra-sre.org) |
+| Image2icon | [Pixport](https://github.com/RandyNorthrup/pixport) |
 | Infuse Pro | [IINA](https://iina.io) |
 | Insomnia | [Restfox](https://restfox.dev), [Voiden](https://voiden.md) |
 | Insync | [Alto](https://alto.hunterwittenborn.com) |
